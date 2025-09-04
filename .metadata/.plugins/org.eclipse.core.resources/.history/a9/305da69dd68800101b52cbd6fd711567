@@ -1,0 +1,20 @@
+package io.star.service;
+
+import io.star.models.User;
+
+public interface UserService {
+
+	User login(String username, String password);
+
+	User get(String username);
+
+	boolean register(String username, String password, String email, String fullname, String phone) throws Exception;
+
+	boolean checkExistEmail(String email) throws Exception;
+
+	boolean checkExistUsername(String username) throws Exception;
+
+	boolean checkExistPhone(String phone) throws Exception;
+
+	void insert(User user) throws Exception;
+}
